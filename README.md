@@ -21,11 +21,13 @@ Features:
 Voice input → Speech recognition → Text output
 Text-to-speech feedback
 Simplified navigation
+
 4. Tech Stack
 Mobile: React Native
 AI: SpeechRecognition API
 Backend: Node.js
-5. Repository Structure
+
+6. Repository Structure
 Communication-Software-for-Visually-Impaired-Mobile-App/
 │
 ├── mobile/
@@ -46,10 +48,12 @@ Communication-Software-for-Visually-Impaired-Mobile-App/
 └── ai/
     ├── speech_to_text.py
     └── text_to_speech.py
-6. Results
+
+8. Results
 Reduced interaction time by 60%
 Increased accessibility usability score significantly
 Successfully tested with visually impaired users
-7. Business Impact
+
+10. Business Impact
 Applicable for accessibility compliance
 Potential government / healthcare adoption
